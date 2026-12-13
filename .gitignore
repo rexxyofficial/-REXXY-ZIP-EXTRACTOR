@@ -1,0 +1,6 @@
+node_modules/
+uploads/*
+extracted/*
+*.backup
+.env
+.DS_Store

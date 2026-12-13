@@ -1,0 +1,255 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090914;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+header {
+  height: 70px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #24243b;
+  background: #101020;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #a855f7;
+}
+
+.status {
+  font-size: 11px;
+  color: #a3a3b8;
+}
+
+.status i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #22c55e;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+main {
+  max-width: 720px;
+  margin: auto;
+  padding: 35px 18px;
+}
+
+.hero {
+  text-align: center;
+  margin: 25px 0 35px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 8px 15px;
+  border: 1px solid #7134a8;
+  color: #d8a5ff;
+  border-radius: 30px;
+  font-size: 11px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 8vw, 55px);
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #a855f7;
+}
+
+.hero p {
+  color: #9696ad;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.upload-card {
+  background: linear-gradient(145deg, #17172b, #11111f);
+  border: 1px solid #34304d;
+  border-radius: 20px;
+  padding: 32px 20px;
+  text-align: center;
+  box-shadow: 0 15px 50px #0005;
+}
+
+.zip-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.upload-card h2 {
+  font-size: 23px;
+}
+
+.upload-card > p {
+  color: #9292a9;
+  font-size: 13px;
+  margin: 10px 0 24px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: .2s;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+.select-btn {
+  padding: 14px 22px;
+  border: 1px solid #a855f7;
+  border-radius: 10px;
+  background: #28203d;
+  color: white;
+}
+
+.file-info {
+  margin: 18px 0;
+  color: #aaaabe;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.extract-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 10px;
+  color: white;
+  background: linear-gradient(90deg, #7c3aed, #a855f7);
+  font-size: 15px;
+}
+
+.extract-btn:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.progress-box {
+  display: none;
+  margin-top: 22px;
+}
+
+.progress-track {
+  height: 8px;
+  background: #303047;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: #a855f7;
+  transition: width .2s;
+}
+
+#progressText {
+  font-size: 12px;
+  color: #c4b5fd;
+  margin-top: 10px;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.results {
+  display: none;
+  margin-top: 30px;
+  padding: 22px;
+  border: 1px solid #34304d;
+  border-radius: 15px;
+  background: #141426;
+}
+
+.result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.result-head h2 {
+  font-size: 18px;
+}
+
+#fileCount {
+  font-size: 12px;
+  color: #c084fc;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #303047;
+}
+
+.file-name {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.file-size {
+  font-size: 10px;
+  color: #9292ad;
+  margin-top: 5px;
+}
+
+.download-btn {
+  background: #29203d;
+  color: #d8b4fe;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 11px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 10px;
+  color: #a855f7;
+  font-size: 14px;
+}
+
+footer small {
+  display: block;
+  margin-top: 9px;
+  color: #77778d;
+  font-size: 10px;
+}
+
+@media(max-width: 480px) {
+  main { padding: 25px 14px; }
+  .upload-card { padding: 27px 16px; }
+  .results { padding: 15px; }
+}

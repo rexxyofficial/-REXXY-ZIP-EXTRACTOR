@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REXXY ZIP EXTRACTOR</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">REXXY<span> ZIP</span></div>
+  <div class="status"><i></i> ONLINE</div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tag">⚡ FAST ZIP EXTRACTION</div>
+    <h1>ZIP <span>EXTRACTOR</span></h1>
+    <p>Extract your ZIP files easily, quickly and securely.</p>
+  </section>
+
+  <section class="upload-card">
+    <div class="zip-icon">📦</div>
+    <h2>Upload ZIP File</h2>
+    <p>Select your ZIP archive to extract files.</p>
+
+    <input type="file" id="zipInput" accept=".zip,application/zip" hidden>
+
+    <button class="select-btn" id="selectBtn">📁 Choose ZIP File</button>
+
+    <div class="file-info" id="fileInfo">
+      No file selected
+    </div>
+
+    <button class="extract-btn" id="extractBtn" disabled>
+      EXTRACT NOW ⚡
+    </button>
+
+    <div class="progress-box" id="progressBox">
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+      <p id="progressText">Preparing...</p>
+    </div>
+
+    <div id="message"></div>
+  </section>
+
+  <section class="results" id="results">
+    <div class="result-head">
+      <h2>Extracted Files</h2>
+      <span id="fileCount">0 Files</span>
+    </div>
+    <div id="fileList"></div>
+  </section>
+
+  <footer>
+    <p>Created by REXXY</p>
+    <small>REXXY ZIP EXTRACTOR © 2026</small>
+  </footer>
+</main>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
