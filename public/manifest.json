@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "REXXY ZIP EXTRACTOR",
+  "short_name": "REXXY ZIP",
+  "description": "Fast and secure ZIP file extractor by REXXY.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08060f",
+  "theme_color": "#10091f",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
